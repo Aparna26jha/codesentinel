@@ -1,17 +1,22 @@
 {
-  "name": "detect",
-  "version": "0.1.0",
+  "name": "codesentinel",
+  "version": "1.0.0",
   "private": true,
+  "author": "Maahi Ramteke (1ST24CY015)",
+  "description": "Static malicious-code detection. Files are scored from visible indicators and never executed.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsx scripts/self-check.ts"
   },
   "dependencies": {
+    "mongodb": "^6.22.0",
     "next": "16.5.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "sql.js": "^1.17.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -21,6 +26,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }

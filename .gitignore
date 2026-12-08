@@ -32,6 +32,13 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# local scan archive
+/data/*.sqlite
+/data/*.sqlite.tmp
+/data/*.sqlite.broken
+/data/.write-probe
 
 # vercel
 .vercel

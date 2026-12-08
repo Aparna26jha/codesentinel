@@ -1,0 +1,6 @@
+MZ
+SYNTHETIC HEADER FIXTURE — not a valid executable and not a program.
+UPX0
+CreateRemoteThread
+VirtualAllocEx
+WriteProcessMemory

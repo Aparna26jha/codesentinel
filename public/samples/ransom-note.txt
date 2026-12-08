@@ -1,0 +1,5 @@
+LAB FIXTURE — this is not a real demand and it does not encrypt anything.
+
+Your files have been encrypted.
+The decryption key in this fixture is not real.
+No payment is requested. No files were changed.
