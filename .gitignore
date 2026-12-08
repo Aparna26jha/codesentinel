@@ -40,6 +40,9 @@ yarn-error.log*
 /data/*.sqlite.broken
 /data/.write-probe
 
+# local handouts for the class presentation; not part of the repository
+/handover/
+
 # vercel
 .vercel
 
